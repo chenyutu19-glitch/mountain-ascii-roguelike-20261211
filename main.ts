@@ -24,4 +24,4 @@ const caps = {
   game_path_max_bytes: 1000,
 };
 writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-console.log('handed in: game/, screenshots/, dossier.json');
+console.log('handed in: game/ (9-region ASCII roguelike), screenshots/, dossier.json');
